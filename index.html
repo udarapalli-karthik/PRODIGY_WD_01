@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Care - Advanced Healthcare</title>
+
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-hospital"></i> Medical Care.
+        </a>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#appointment">Appointment</a>
+        </div>
+        <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+
+
+    <main>
+
+        <section id="home" class="hero-section">
+            <div class="hero-text">
+                <span class="badge">Top Rated Hospital</span>
+                <h1>Your Health, <br>Our Priority.</h1>
+                <p>Experience world-class healthcare with state-of-the-art facilities and top medical professionals
+                    dedicated to your well-being.</p>
+                <div class="action-btns">
+                    <a href="#appointment" class="btn btn-primary">Book Appointment <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-graphics">
+                <div class="glass-card stat-card-1">
+                    <i class="fa-solid fa-user-doctor"></i>
+                    <div>
+                        <h3>500+</h3>
+                        <p>Specialists</p>
+                    </div>
+                </div>
+                <div class="glass-card stat-card-2">
+                    <i class="fa-solid fa-heart-circle-check"></i>
+                    <div>
+                        <h3>50k+</h3>
+                        <p>Patients Healed</p>
+                    </div>
+                </div>
+                <div class="main-image-placeholder">
+                    <i class="fa-solid fa-hospital"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-container glass-container">
+                <div class="about-content">
+                    <h3>Setting the Standard in Healthcare</h3>
+                    <p>Medical Care provides compassionate care and exceptional medical expertise. We believe in
+                        treating patients with the dignity and respect they deserve while utilizing the latest
+                        technological advancements in the medical field.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-check"></i> 24/7 Emergency Care
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-check"></i> Advanced ICU
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-check"></i> Modern Laboratory
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-check"></i> Pharmacy Support
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="services" class="services-section">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-container">
+                    <div class="icon-box"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care from diagnosis to rehabilitation.</p>
+                </div>
+                <div class="service-card glass-container">
+                    <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Neurology</h3>
+                    <p>Advanced treatments for neurological and brain disorders.</p>
+                </div>
+                <div class="service-card glass-container">
+                    <div class="icon-box"><i class="fa-solid fa-bone"></i></div>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for bones, joints, ligaments, and muscles.</p>
+                </div>
+                <div class="service-card glass-container">
+                    <div class="icon-box"><i class="fa-solid fa-lungs"></i></div>
+                    <h3>Pulmonology</h3>
+                    <p>Specialized treatments for respiratory and lung diseases.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="appointment" class="appointment-section">
+            <div class="section-title">
+                <h2>Book an Appointment</h2>
+                <div class="underline"></div>
+                <p>Register online to schedule your visit with our specialists.</p>
+            </div>
+
+            <div class="form-container glass-container">
+                <form id="bookingForm">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Patient Name</label>
+                            <div class="input-field">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="patientName" placeholder="Full Name" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Patient Age</label>
+                            <div class="input-field">
+                                <i class="fa-solid fa-calendar"></i>
+                                <input type="number" id="patientAge" placeholder="Age" min="1" max="150" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Mobile Number</label>
+                            <div class="input-field">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="mobileNo" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Department</label>
+                            <div class="input-field">
+                                <i class="fa-solid fa-stethoscope"></i>
+                                <select id="department" required>
+                                    <option value="" disabled selected>Select Speciality</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="neurology">Neurology</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="general">General Physician</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Address</label>
+                        <div class="input-field textarea-field">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <textarea id="address" placeholder="Residential Address" rows="3" required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Confirm Appointment</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+                <div id="successMessage" class="hidden">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Booking Successful!</h3>
+                    <p>We will contact you shortly to confirm the time.</p>
+                    <button id="resetBtn" class="btn btn-outline">Book Another</button>
+                </div>
+            </div>
+        </section>
+
+
+        <div id="serviceModal" class="modal hidden">
+            <div class="modal-content glass-container">
+                <span class="close-btn"><i class="fa-solid fa-xmark"></i></span>
+                <div class="modal-header">
+                    <div id="modalIcon" class="icon-box"></div>
+                    <h3 id="modalTitle">Service Title</h3>
+                </div>
+                <div class="modal-body">
+                    <p id="modalDescription">Detailed description goes here...</p>
+                    <ul id="modalFeatures" class="modal-features-list">
+
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="#appointment" id="modalBookBtn" class="btn btn-primary">Book This Service</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+    <footer class="footer glass-container">
+        <div class="footer-content">
+            <div class="brand">
+                <h2><i class="fa-solid fa-hospital"></i> Medical Care.</h2>
+                <p>Bringing advanced medical care to your doorstep.</p>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Medical Care. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
